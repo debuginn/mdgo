@@ -3,12 +3,12 @@
 
 name = "mdgo"
 license = "MIT"
-licenselink = "https://github.com/debuginn/mdgo/blob/master/LICENSE"
+licenselink = "https://github.com/debuginn/mdgo/blob/main/LICENSE"
 description = "A hugo theme based on MDUI."
-homepage = "http://example.com/"
+homepage = "https://github.com/debuginn/mdgo"
 tags = ["mdui","mdx","md"]
 features = []
-min_version = "0.41.0"
+min_version = "0.43.0"
 
 [author]
   name = "debuginn"
