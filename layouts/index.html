@@ -1,10 +1,10 @@
+{{- $commonJS := resources.Get "js/common.js" -}}
+{{- $materialIconFont := resources.Get "mdui/icons/material-icons/material_2_icon_font.woff2" -}}
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<!--    <link rel="preload" href="/asset/js/common.js" as="script">-->
-<!--    <link rel="preload" href="{{ "assets/common.js" | absURL }}" as="script">-->
-    <link rel="preload" href="{{ "mdx/mdui/icons/material-icons/material_2_icon_font.woff2" | relURL }}" as="script">
+    <link rel="preload" href="{{ $materialIconFont.RelPermalink }}" as="font" type="font/woff2" crossorigin>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta property="og:title" content="Debug客栈 - 做一个爱分享的程序猿">
     <meta property="og:type" content="article">
@@ -589,8 +589,7 @@ var prism_settings = {"pluginUrl":"https:\/\/www.debuginn.cn\/wp-content\/plugin
         id="mkaz-code-syntax-prism-js-js"></script>
 <script type="text/javascript" src="https://www.debuginn.cn/wp-content/themes/mdx/mdui/js/mdui.min.js?ver=2.0.3.7a213af"
         id="mdx_mdui_js-js"></script>
-<!--<script type="text/javascript" src="{{ "assets/common.js" | absURL }}" id="mdgo-common-js"></script>-->
-<script type="text/javascript" src="js/common.js"></script>
+<script type="text/javascript" src="{{ $commonJS.RelPermalink }}"></script>
 <script type="text/javascript" src="https://www.debuginn.cn/wp-content/themes/mdx/js/search.js?ver=2.0.3.7a213af"
         id="mdx_rs_js-js"></script>
 <script type="text/javascript" src="https://www.debuginn.cn/wp-content/themes/mdx/js/flickity.min.js?ver=2.0.3.7a213af"
